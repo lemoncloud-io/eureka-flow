@@ -1,5 +1,11 @@
 # Changelog
 
+## [2026-12-01] - root@0.73.1, @flows/web@0.73.1
+
+### Bug Fixes
+
+- (web) move the tool WebSocket from chatic to eureka-sockets (#138)
+
 ## [2026-08-25] - root@0.73.0, @flows/web@0.73.0
 
 ### Features
